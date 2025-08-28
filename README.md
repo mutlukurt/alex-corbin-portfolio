@@ -48,6 +48,6 @@ No build steps required.
 
 MIT — see [`LICENSE`](./LICENSE).
 
-© 2025 Alex Corbin. Built with care. Mutlu Kurt
+© 2025 Mutlu Kurt. Built with care.
 
 
